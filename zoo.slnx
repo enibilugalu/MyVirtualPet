@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zoo.vcxproj" Id="c6447b71-e504-4448-813d-07c5e8420c99" />
+</Solution>
